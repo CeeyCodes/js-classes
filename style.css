@@ -1,0 +1,13 @@
+.dark-mode{
+    background-color: black;
+}
+
+body.dark-mode h2{
+    color: white;
+}
+
+body.dark-mode div{
+    color: white;
+}
+
+
